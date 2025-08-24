@@ -1,0 +1,14 @@
+.impact{
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: xx-large;
+  font-weight: 900;
+}
+
+.bg-blue{
+  background-color: blue;
+}
+
+.shape{
+  height: 70px;
+  width: 200px;
+}
